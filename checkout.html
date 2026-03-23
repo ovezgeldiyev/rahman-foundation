@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Checkout</title>
+  </head>
+
+  <body>
+    <main class="main ex">
+      <!-- header start
+    =========================================== -->
+      <header class="header" id="header">
+        <div class="auto__container">
+          <div class="header__inner">
+            <a href="#" class="header__inner-logo">
+              <img src="./images/logo.png" alt="" />
+            </a>
+            <div class="nav__inner-buttons">
+              <a href="#" class="nav__inner-back">
+                <span> Back to Donate </span>
+              </a>
+              <a href="#" class="button bas"> BASKET (2) </a>
+            </div>
+            <div class="header__inner-buttons">
+              <div class="basketBtn">
+                <img src="./images/icons/basket.svg" alt="" />
+                <div class="basket__number">
+                  <span> 0 </span>
+                </div>
+              </div>
+              <a href="#" class="button primary"> Donate </a>
+            </div>
+            <div class="basket">
+              <div class="basket__inner">
+                <div class="basket__inner-content">
+                  <div class="basket__inner-close">
+                    <svg>
+                      <use xlink:href="#closeIcon"></use>
+                    </svg>
+                  </div>
+                  <div class="basket__inner-title">
+                    <h5>YOUR DONATION CART</h5>
+                  </div>
+                  <div class="basket__inner-info">
+                    <div class="basket__inner-col">
+                      <h6 class="sm">Gaza Emergency</h6>
+                      <p>Single Donation Payment</p>
+                      <h6 class="sm">£100</h6>
+                    </div>
+                    <div class="basket__inner-col">
+                      <button type="button">REMOVE</button>
+                    </div>
+                  </div>
+                  <div class="basket__inner-info">
+                    <div class="basket__inner-col">
+                      <h6 class="sm">Medical Pack</h6>
+                      <h6 class="sm">£10</h6>
+                      <div class="spin">
+                        <button type="button" id="down" class="down"></button>
+                        <div class="spin__input">
+                          <input
+                            type="number"
+                            name="amount"
+                            value="1"
+                            id="amount"
+                          />
+                        </div>
+                        <button type="button" id="up" class="up"></button>
+                      </div>
+                    </div>
+                    <div class="basket__inner-col">
+                      <button type="button">REMOVE</button>
+                    </div>
+                  </div>
+                  <h6 class="sm">Please support us further</h6>
+                  <div class="basket__inner-row">
+                    <div class="basket__inner-name">
+                      <button type="button"></button>
+                      <p>Medical Pack</p>
+                    </div>
+                    <h6 class="sm">£10</h6>
+                  </div>
+                </div>
+              </div>
+              <div class="basket__total">
+                <div class="basket__total-title">
+                  <h6 class="mid">Total</h6>
+                  <h5>$500</h5>
+                </div>
+                <button type="button" class="button primary">Checkout</button>
+                <button type="button" class="button secondary">
+                  ADD ANOTHER DONATION
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <!-- header end
+  =========================================== -->
+      <!-- checkout start
+    =========================================== -->
+      <section class="checkout">
+        <div class="auto__container">
+          <div class="checkout__wrapper">
+            <div class="checkout__inner active" id="step1">
+              <div class="checkout__head">
+                <h4>YOUR INFORMATION</h4>
+                <p>Fields marked with <span>*</span> are mandatory.</p>
+              </div>
+              <div class="checkout__group">
+                <div class="inputc__outer sm">
+                  <label for="">Title <span> *</span> </label>
+                  <div class="inputc sel">
+                    <select name="" id="">
+                      <option value="" hidden>Title</option>
+                      <option value="">Title1</option>
+                      <option value="">Title2</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="checkout__row">
+                  <div class="inputc__outer">
+                    <label for="">First Name <span> *</span> </label>
+                    <div class="inputc">
+                      <input required type="text" placeholder="First Name" />
+                    </div>
+                  </div>
+                  <div class="inputc__outer">
+                    <label for="">Last Name <span> *</span> </label>
+                    <div class="inputc">
+                      <input required type="text" placeholder="Last Name" />
+                    </div>
+                  </div>
+                  <div class="inputc__outer">
+                    <label for="">Phone <span> *</span> </label>
+                    <div class="inputc">
+                      <input required type="tel" placeholder="Phone Number" />
+                    </div>
+                  </div>
+                  <div class="inputc__outer">
+                    <label for="">Email <span> *</span> </label>
+                    <div class="inputc">
+                      <input required type="email" placeholder="Email" />
+                    </div>
+                  </div>
+                </div>
+                <div class="checkout__group-info">
+                  <h6 class="sm">
+                    <b> Would you like to find out more about our work? </b>
+                  </h6>
+                  <p>Select your preferred method of contact.</p>
+                  <div class="checkout__group-row">
+                    <div class="checkc">
+                      <input type="checkbox" name="contactMethod" />
+                      <label for=""> Email </label>
+                    </div>
+                    <div class="checkc">
+                      <input type="checkbox" name="contactMethod" />
+                      <label for=""> Post </label>
+                    </div>
+                    <div class="checkc">
+                      <input type="checkbox" name="contactMethod" />
+                      <label for=""> SMS </label>
+                    </div>
+                    <div class="checkc">
+                      <input type="checkbox" name="contactMethod" />
+                      <label for=""> Phone </label>
+                    </div>
+                  </div>
+                  <p>
+                    I’d like to receive occasional SMS updates from Global to
+                    learn more about the impact of my donation, and how I can
+                    continue to support, through vital fundraising appeals,
+                    campaigns and events.
+                  </p>
+                </div>
+              </div>
+              <div class="checkout__group">
+                <div class="checkout__head">
+                  <h4>BILLING ADDRESS</h4>
+                </div>
+                <div class="checkout__row">
+                  <div class="inputc__outer">
+                    <label for="">Line 1<span> *</span> </label>
+                    <div class="inputc">
+                      <input required type="text" placeholder="Line 1" />
+                    </div>
+                  </div>
+                  <div class="inputc__outer">
+                    <label for="">Line 2<span> *</span> </label>
+                    <div class="inputc">
+                      <input required type="text" placeholder="Line 2" />
+                    </div>
+                  </div>
+                  <div class="inputc__outer">
+                    <label for="">Line 3<span> *</span> </label>
+                    <div class="inputc">
+                      <input required type="text" placeholder="Line 3" />
+                    </div>
+                  </div>
+                  <div class="inputc__outer">
+                    <label for="">Town / City <span> *</span> </label>
+                    <div class="inputc">
+                      <input required type="text" placeholder="Town / City" />
+                    </div>
+                  </div>
+                  <div class="inputc__outer">
+                    <label for="">State / County</label>
+                    <div class="inputc">
+                      <input type="text" placeholder="State / County" />
+                    </div>
+                  </div>
+                  <div class="inputc__outer">
+                    <label for="">Postcode <span> *</span> </label>
+                    <div class="inputc">
+                      <input required type="text" placeholder="Postcode" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="checkout__group">
+                <div class="checkout__head">
+                  <h4>GIFTAID</h4>
+                </div>
+                <div class="gift">
+                  <h6 class="big">Turn that into <b>£125</b> <span>*</span></h6>
+                  <p>
+                    Boost your donation by 25p of Gift Aid for every £1 you
+                    donate, at no extra cost to you.
+                  </p>
+                  <div class="radioc">
+                    <input type="radio" name="gift" />
+                    <label for="">
+                      Yes, I am a UK Tax Payer and I would like Mercy Relief to
+                      reclaim the tax on this donation and any donations I make
+                      in the future or have made in the past 4 years.
+                    </label>
+                  </div>
+                  <div class="radioc">
+                    <input type="radio" name="gift" />
+                    <label for="">
+                      No, I do not want Gift Aid applied to my donations
+                    </label>
+                  </div>
+                </div>
+                <div class="checkc uniq">
+                  <input type="checkbox" />
+                  <label for="">
+                    I accept the Global Ehsan Relief terms and conditions
+                    <span>*</span>
+                  </label>
+                </div>
+                <button
+                  type="button"
+                  class="button dark stepBtn"
+                  data-tab="#step2"
+                >
+                  Next Step
+                  <span>
+                    <img src="images/icons/chevron-left.svg" alt="" />
+                  </span>
+                </button>
+              </div>
+            </div>
+            <!-- tab 2 -->
+            <div class="checkout__inner" id="step2">
+              <div class="checkout__head">
+                <h4>Payment Options</h4>
+              </div>
+              <div class="checkout__body">
+                <button
+                  type="button"
+                  class="checkout__back stepBtn"
+                  data-tab="#step1"
+                >
+                  <svg>
+                    <use xlink:href="#chevronLeft"></use>
+                  </svg>
+                  Back to Your Information
+                </button>
+                <h6 class="mid">Select Payment Method</h6>
+                <div class="payment">
+                  <div class="payment__items">
+                    <div class="payment__item">
+                      <input
+                        type="radio"
+                        name="payment"
+                        data-value="#formBtn1"
+                      />
+                      <label for="">
+                        <img src="images/checkout/paypal.png" alt="" />
+                        Paypal
+                      </label>
+                    </div>
+                    <div class="payment__item">
+                      <input
+                        type="radio"
+                        name="payment"
+                        data-value="#formBtn2"
+                      />
+                      <label for="">
+                        <img src="images/checkout/applePay.svg" alt="" />
+                        Apple Pay
+                      </label>
+                    </div>
+                    <div class="payment__item">
+                      <input
+                        type="radio"
+                        name="payment"
+                        data-value="#formBtn3"
+                      />
+                      <label for="">
+                        <img src="images/checkout/googlePay.svg" alt="" />
+                        Google Pay
+                      </label>
+                    </div>
+                    <div class="payment__item">
+                      <input
+                        type="radio"
+                        name="payment"
+                        data-value="#formBtn4"
+                      />
+                      <label for="">
+                        <img
+                          style="height: 16px"
+                          src="images/checkout/card.svg"
+                          alt=""
+                        />
+                        Debit / Credit Card
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="paymentInfo" id="debit">
+                    <div class="inputc__row">
+                      <div class="inputc__outer w-50">
+                        <div class="inputc">
+                          <input type="text" placeholder="Card Number" />
+                        </div>
+                      </div>
+                      <div class="inputc__outer w-30">
+                        <div class="inputc">
+                          <input type="text" placeholder="MM/YY" />
+                        </div>
+                      </div>
+                      <div class="inputc__outer w-20">
+                        <div class="inputc">
+                          <input type="text" placeholder="CVV" />
+                        </div>
+                      </div>
+                      <div class="inputc__outer w-100">
+                        <div class="inputc">
+                          <input type="text" placeholder="Name on card" />
+                        </div>
+                      </div>
+                      <div class="inputc__outer w-50">
+                        <div class="inputc sel">
+                          <select name="" id="">
+                            <option value="0">United Kingdom</option>
+                            <option value="1">United Kingdom</option>
+                            <option value="2">United Kingdom</option>
+                          </select>
+                        </div>
+                      </div>
+                      <div class="inputc__outer w-50">
+                        <div class="inputc">
+                          <input type="text" placeholder="Postal Code" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="checkout__total">
+                  <div class="checkout__total-row">
+                    <p class="lg">Your Donation Total:</p>
+                    <h6 class="sm">£100.00</h6>
+                  </div>
+                  <button
+                    type="button"
+                    class="button paypal stepBtn formBtn"
+                    data-tab="#step3"
+                    id="formBtn1"
+                  >
+                    <img src="images/checkout/paypalBtn.svg" alt="" />
+                  </button>
+                  <button
+                    type="button"
+                    class="button apple stepBtn formBtn"
+                    data-tab="#step3"
+                    id="formBtn2"
+                  >
+                    <img src="images/checkout/applePayBtn.svg" alt="" />
+                  </button>
+                  <button
+                    type="button"
+                    class="button google stepBtn formBtn"
+                    data-tab="#step3"
+                    id="formBtn3"
+                  >
+                    <img src="images/checkout/googlePayBtn.svg" alt="" />
+                  </button>
+                  <button
+                    type="button"
+                    class="button primary stepBtn formBtn"
+                    data-tab="#step3"
+                    id="formBtn4"
+                  >
+                    Donate Now
+                    <span>
+                      <img src="./images/icons/padlock.svg" alt="" />
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- tab 2 -->
+            <div class="checkout__inner" id="step3">
+              <div class="checkout__head">
+                <h6>Confirmation</h6>
+              </div>
+              <div class="checkout__body">
+                <div class="checkout__thanks">
+                  <div class="checkout__thanks-inner">
+                    <h5>Thank you For your Donation</h5>
+                    <p class="med">
+                      Lorem ipsum dolor sit amet, consetetur sadipscing elitr,
+                      sed diam nonumy eirmod tempor invidunt ut labore et dolore
+                      magna aliquyam erat, sed diam voluptua. At vero eos et
+                      accusam et justo duo dolores et ea rebum. Stet clita kasd
+                      gubergren, no sea takimata sanctus est Lorem ipsum dolor
+                      sit amet. Lorem ipsum dolor sit amet, consetetur
+                      sadipscing elitr, sed diam nonumy eirmod tempor invidunt
+                      ut labore et dolore magna aliquyam erat, sed diam
+                      voluptua. At vero eos et accusam et justo duo dolores et
+                      ea rebum. Stet clita kasd gubergren, no sea takimata
+                      sanctus est Lorem ipsum dolor sit amet.
+                    </p>
+                  </div>
+                  <a href="index.html" class="button primary">
+                    Return to Homepage
+                    <span>
+                      <img src="images/icons/arrow-right-white.svg" alt="" />
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="checkoutSummary">
+              <div class="checkoutSummary__head faqBtn" data-faq="#faq1">
+                <h4>DONATION SUMMARY</h4>
+              </div>
+              <div class="checkoutSummary__body faqEvent" id="faq1">
+                <div class="checkoutSummary__info">
+                  <div class="checkoutSummary__col">
+                    <h6 class="sm">Gaza Emergency</h6>
+                    <p>Single Donation Payment</p>
+                  </div>
+                  <div class="checkoutSummary__col">
+                    <h6 class="sm">£100</h6>
+                  </div>
+                </div>
+                <div class="checkoutSummary__info">
+                  <div class="checkoutSummary__col">
+                    <h6 class="sm">Sudan Emergency</h6>
+                    <p>Single Donation Payment</p>
+                  </div>
+                  <div class="checkoutSummary__col">
+                    <h6 class="sm">£500</h6>
+                  </div>
+                </div>
+                <div class="checkoutSummary__title">
+                  <h6 class="sm">Please support us further</h6>
+                </div>
+                <div class="checkoutSummary__row">
+                  <div class="checkoutSummary__name">
+                    <button type="button"></button>
+                    <p>Medical Pack</p>
+                  </div>
+                  <h6 class="sm">£500</h6>
+                </div>
+                <div class="checkoutSummary__row">
+                  <div class="checkoutSummary__name">
+                    <button type="button"></button>
+                    <p>Olive Tree</p>
+                  </div>
+                  <h6 class="sm">£50</h6>
+                </div>
+                <div class="checkoutSummary__row">
+                  <div class="checkoutSummary__name">
+                    <button type="button"></button>
+                    <p>Food Pack</p>
+                  </div>
+                  <h6 class="sm">£150</h6>
+                </div>
+              </div>
+              <div class="checkoutSummary__total">
+                <h6 class="mid">Total:</h6>
+                <h5>£500</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- checkout end
+    =========================================== -->
+      <div class="donate" style="display: none;">
+        <div class="auto__container">
+          <div class="donate__inner">
+            <div class="donate__inner-title" id="donateBtn">
+              <h4>QUICK <b>DONATE</b></h4>
+              <span></span>
+            </div>
+            <div class="donate__inner-row" id="donateContent">
+              <div class="donate__inner-item">
+                <div class="select uniq">
+                  <select name="" id="">
+                    <option value="0" hidden>Give Once</option>
+                    <option value="1">Lorem ipsum dolor</option>
+                    <option value="2">Lorem ipsum dolor</option>
+                    <option value="3">Lorem ipsum dolor sit</option>
+                  </select>
+                </div>
+              </div>
+              <div class="donate__inner-item">
+                <div class="input uniq">
+                  <input type="text" value="£10.00" />
+                </div>
+              </div>
+              <div class="donate__inner-item">
+                <div class="select uniq">
+                  <select name="" id="">
+                    <option value="0" hidden>General Donation</option>
+                    <option value="1">Lorem ipsum dolor</option>
+                    <option value="2">Lorem ipsum dolor</option>
+                    <option value="3">Lorem ipsum dolor sit</option>
+                  </select>
+                </div>
+              </div>
+              <div class="donate__inner-item">
+                <button type="submit" class="button primary">Donate Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- Sprites
+    =========================================== -->
+    <svg style="display: none">
+      <symbol id="searchIcon" viewBox="0 0 12.942 12.946">
+        <g>
+          <path
+            id="Icon_ionic-ios-search_-_Outline"
+            data-name="Icon ionic-ios-search - Outline"
+            d="M16.794,17.389a.6.6,0,0,1-.434-.186l-3.516-3.549A5.12,5.12,0,0,1,9.62,14.78a5.175,5.175,0,1,1,4.067-1.98l3.541,3.574a.605.605,0,0,1-.021.851A.589.589,0,0,1,16.794,17.389Zm-3.943-3.87,3.58,3.614a.5.5,0,0,0,.362.156.49.49,0,0,0,.343-.136.5.5,0,0,0,.018-.709l-3.6-3.636.028-.035A5.023,5.023,0,0,0,14.691,9.61a5.07,5.07,0,1,0-5.07,5.07,5.022,5.022,0,0,0,3.2-1.133ZM9.62,13.68A4.069,4.069,0,1,1,12.5,12.488,4.044,4.044,0,0,1,9.62,13.68Zm0-8.033a3.969,3.969,0,1,0,2.807,1.163A3.944,3.944,0,0,0,9.62,5.647Z"
+            transform="translate(-4.45 -4.443)"
+            fill="currentColor"
+          />
+        </g>
+      </symbol>
+      <symbol id="closeIcon" viewBox="0 0 13.595 13.595">
+        <g
+          id="Group_3222"
+          data-name="Group 3222"
+          transform="translate(-346.573 -22)"
+        >
+          <g
+            id="Group_3219"
+            data-name="Group 3219"
+            transform="translate(346.573 22)"
+          >
+            <path
+              id="Path_3759"
+              data-name="Path 3759"
+              d="M17.008,1.479H.739A.742.742,0,0,1,0,.739H0A.742.742,0,0,1,.739,0H17.008a.742.742,0,0,1,.739.739h0A.742.742,0,0,1,17.008,1.479Z"
+              transform="translate(0 12.549) rotate(-45)"
+              fill="currentColor"
+            />
+            <path
+              id="Path_4005"
+              data-name="Path 4005"
+              d="M17.008,1.479H.739A.742.742,0,0,1,0,.739H0A.742.742,0,0,1,.739,0H17.008a.742.742,0,0,1,.739.739h0A.742.742,0,0,1,17.008,1.479Z"
+              transform="translate(1.046 0) rotate(45)"
+              fill="currentColor"
+            />
+          </g>
+        </g>
+      </symbol>
+      <symbol id="arrow-right" viewBox="0 0 20.243 13.501">
+        <path
+          id="Icon_ionic-ios-arrow-round-back"
+          data-name="Icon ionic-ios-arrow-round-back"
+          d="M15.216,11.51a.919.919,0,0,1,.007,1.294l-4.268,4.282H27.218a.914.914,0,0,1,0,1.828H10.955L15.23,23.2a.925.925,0,0,1-.007,1.294.91.91,0,0,1-1.287-.007L8.142,18.647h0a1.026,1.026,0,0,1-.19-.288.872.872,0,0,1-.07-.352.916.916,0,0,1,.26-.64l5.794-5.836A.9.9,0,0,1,15.216,11.51Z"
+          transform="translate(-7.882 -11.252)"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="chevronLeft" viewBox="0 0 6.85 12.287">
+        <path
+          id="Path_65"
+          data-name="Path 65"
+          d="M0,0,5.436,5.436,10.873,0"
+          transform="translate(6.143 0.707) rotate(90)"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-width="1"
+        />
+      </symbol>
+    </svg>
+    <!-- js
+    =========================================== -->
+    <script src="./js/jquery.js"></script>
+    <script src="./js/slick.min.js"></script>
+    <script src="./js/numberVal.js"></script>
+    <script src="./js/checkout.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

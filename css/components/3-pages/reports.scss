@@ -1,0 +1,139 @@
+.reports {
+  padding: 40px 0 80px;
+  &__inner {
+    position: relative;
+    max-width: 1080px;
+    margin: 0 auto;
+    &-title {
+      margin-bottom: 25px;
+      text-align: center;
+    }
+    &-row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -15px;
+    }
+    &-foot {
+      padding-top: 25px;
+      box-sizing: border-box;
+      display: flex;
+      justify-content: center;
+    }
+  }
+  &Item {
+    width: calc(33.3% - 30px);
+    margin: 15px;
+    position: relative;
+    transition: 0.3s ease;
+    border-radius: 5px;
+    overflow: hidden;
+    &:hover {
+      opacity: 1;
+      .reportsItem {
+        &__image {
+          img {
+            transform: scale(1.1);
+          }
+        }
+      }
+    }
+    &__image {
+      position: relative;
+      padding-bottom: 100%;
+      width: 100%;
+      box-sizing: border-box;
+      overflow: hidden;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+        transition: 0.3s ease;
+      }
+    }
+    &__content {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #01161cbe;
+      h6 {
+        text-transform: uppercase;
+        color: $white;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      span {
+        width: 15px;
+        height: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 10px;
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+// 930px
+@mixin reports-md-lg {
+  .reports {
+    padding: 40px 0 60px;
+    &__inner {
+      &-row {
+        margin: 0 -8px;
+      }
+    }
+    &Item {
+      width: calc(33.3% - 16px);
+      margin: 8px;
+    }
+  }
+}
+// 750px
+@mixin reports-sm-md {
+  .reports {
+    padding: 40px 0;
+    &__inner {
+      &-row {
+        margin: 0 -8px;
+      }
+    }
+    &Item {
+      width: calc(50% - 16px);
+      margin: 8px;
+    }
+  }
+}
+// 650px
+@mixin reports-sm-md-extra {
+  .reports {
+    &__inner {
+      &-title {
+        text-align: start;
+        margin-bottom: 30px;
+      }
+      &-row {
+        margin: 0;
+      }
+      &-foot {
+        padding-top: 40px;
+      }
+    }
+    &Item {
+      width: 100%;
+      margin: 0 0 30px 0;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}

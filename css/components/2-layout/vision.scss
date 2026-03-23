@@ -1,0 +1,92 @@
+.vision {
+  position: relative;
+  box-sizing: border-box;
+  &__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    pointer-events: none;
+    iframe,
+    img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      object-fit: cover;
+    }
+    img {
+      z-index: 1;
+    }
+    &::before {
+      position: absolute;
+      content: "";
+      width: 100%;
+      height: 100%;
+      top: 0;
+      z-index: 2;
+      left: 0;
+      background: linear-gradient(
+        -90deg,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(0, 0, 0, 1) 100%
+      );
+    }
+  }
+  &__inner {
+    position: relative;
+    min-height: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: $white;
+    padding: 80px 0;
+    box-sizing: border-box;
+    &-content {
+      z-index: 3;
+      position: relative;
+      max-width: 520px;
+    }
+    h2 {
+      margin-bottom: 30px;
+    }
+    .button {
+      padding: 12px 22px;
+      background-color: transparent;
+      border: 1px solid $white;
+      &:hover {
+        opacity: 1;
+        background-color: $primary;
+        border-color: $primary;
+      }
+      span {
+        width: 12px;
+        height: 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 7px;
+      }
+    }
+  }
+}
+// 1024px
+@mixin vision-lg-xlg {
+  .vision {
+    &__inner {
+      padding: 40px 0;
+    }
+  }
+}
+// 540px
+@mixin vision-xsm-sm {
+  .vision {
+    &__inner {
+      justify-content: flex-end;
+    }
+  }
+}

@@ -1,0 +1,74 @@
+.team {
+  padding: 40px 0 60px;
+  background-color: $white;
+  &__inner {
+    &-title {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 40px;
+    }
+    &-slider {
+      margin: 0 -10px;
+    }
+    &-wrapper {
+      max-width: 940px;
+      margin: 0 auto;
+    }
+    .slick {
+      &-track {
+        display: flex !important;
+      }
+      &-slide {
+        height: unset !important;
+        margin: 0 10px;
+      }
+      &-list {
+        overflow: visible !important;
+      }
+    }
+    h2 {
+      margin-bottom: 20px;
+    }
+  }
+  &Item {
+    &__image {
+      width: 100%;
+      padding-bottom: 100%;
+      position: relative;
+      border-radius: 5px;
+      overflow: hidden;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+    &__content {
+      padding: 20px 20px 0 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    h6 {
+      font-weight: 700;
+      margin-bottom: 15px;
+      font-family: $mainFont;
+    }
+  }
+}
+// 540px
+@mixin team-xsm-sm {
+  .team {
+    padding: 40px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 30px;
+      }
+      &-wrapper {
+        width: 70%;
+      }
+    }
+  }
+}

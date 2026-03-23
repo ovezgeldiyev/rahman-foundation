@@ -1,0 +1,217 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  // @include hero-xxxlg-xxxxlg;
+  h1 {
+    font-size: 55px;
+  }
+  h2 {
+    &.big {
+      font-size: 55px;
+    }
+  }
+}
+// 1250px
+@include xlg-xxlg-extra {
+  // @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1 {
+    font-size: 50px;
+  }
+  h2 {
+    font-size: 35px;
+    &.big {
+      font-size: 45px;
+    }
+  }
+  h3 {
+    font-size: 30px;
+  }
+  .search {
+    margin: 0 20px;
+  }
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+
+  @include hero-xlg-xxlg;
+  @include help-xlg-xxlg;
+  @include project-xlg-xxlg;
+  @include news-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  .main {
+    padding-top: 60px;
+    &.sm {
+      padding-top: 60px;
+    }
+  }
+  .basket {
+    &Link {
+      width: calc(100% + 40px);
+      max-width: unset;
+      margin: 0 -20px;
+      padding: 20px;
+      border-bottom: 1px solid #e6e6e6;
+      position: relative;
+      &::before {
+        position: absolute;
+        top: 50%;
+        right: 0;
+        width: 7px;
+        height: 7px;
+        border-top: 1px solid #414141;
+        border-right: 1px solid #414141;
+        content: "";
+        transform: translateY(-70%) rotate(45deg);
+      }
+      .basket__number {
+        width: 20px;
+        height: 20px;
+        margin-right: 10px;
+        span {
+          font-size: 12px;
+        }
+      }
+      b {
+        font-size: 20px;
+        line-height: 27px;
+      }
+    }
+  }
+  .search {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    margin: 0;
+    border-bottom: 1px solid #eaeaea;
+    b {
+      font-size: 25px;
+      font-weight: 500;
+      font-family: $oswald;
+      color: $textColor;
+      display: block;
+      text-transform: uppercase;
+    }
+    span {
+      width: 20px;
+      height: 20px;
+    }
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include about-lg-xlg;
+  @include footer-lg-xlg;
+  @include contact-lg-xlg;
+  @include vision-lg-xlg;
+
+  @include hero-lg-xlg;
+  @include project-lg-xlg;
+  @include donation-lg-xlg;
+  @include donate-lg-xlg;
+  @include calc-lg-xlg;
+  @include checkout-lg-xlg;
+  @include faq-lg-xlg;
+}
+// 930px
+@include md-lg {
+  @include impact-md-lg;
+  @include faq-md-lg;
+  @include reports-md-lg;
+  @include mission-md-lg;
+
+  @include news-md-lg;
+  @include about-md-lg;
+  @include blogs-md-lg;
+  @include events-md-lg;
+  @include calc-md-lg;
+  @include checkout-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 45px;
+  }
+  h2 {
+    &.big {
+      font-size: 40px;
+    }
+  }
+  h6 {
+    &.sup {
+      margin-bottom: 10px;
+    }
+  }
+  @include checkout-sm-md;
+  @include footer-sm-md;
+  @include reports-sm-md;
+  @include contact-sm-md;
+
+  @include hero-sm-md;
+  @include about-sm-md;
+  @include donate-sm-md;
+  @include donation-sm-md;
+  @include mission-sm-md;
+  @include news-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include reports-sm-md-extra;
+  @include impact-sm-md-extra;
+  @include volunteer-sm-md-extra;
+
+  @include work-sm-md-extra;
+  @include donation-sm-md-extra;
+  @include events-sm-md-extra;
+  @include calc-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h2 {
+    &.big {
+      font-size: 35px;
+    }
+  }
+  .instant {
+    padding: 20px 20px 30px 20px;
+  }
+  @include header-xsm-sm;
+  @include vision-xsm-sm;
+  @include footer-xsm-sm;
+  @include blogs-xsm-sm;
+  @include basket-xsm-sm;
+  @include mission-xsm-sm;
+
+  @include help-xsm-sm;
+  @include news-xsm-sm;
+  @include hero-xsm-sm;
+  @include donate-xsm-sm;
+  @include contact-xsm-sm;
+  @include team-xsm-sm;
+  @include checkout-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  // @include header-xxsm-xsm;
+}
+// 380px
+@include xxxsm-xxsm {
+  // @include header-xxxsm-xxsm;
+}

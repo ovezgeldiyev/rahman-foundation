@@ -1,0 +1,92 @@
+.mission {
+  background-color: $main;
+  color: $white;
+  padding: 40px 0 50px;
+  &__inner {
+    max-width: 940px;
+    margin: 0 auto;
+    &-title {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      text-align: center;
+    }
+    &-row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -10px;
+    }
+    h2 {
+      margin-bottom: 20px;
+    }
+  }
+  &Item {
+    width: calc(33.3% - 20px);
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #2d354d;
+    border-radius: 5px;
+    padding: 48px 20px;
+    box-sizing: border-box;
+    text-align: center;
+    &__icon {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 20px;
+      &.big {
+        width: 50px;
+      }
+      &.mid {
+        width: 44px;
+      }
+      img {
+        width: 100%;
+      }
+    }
+    h6 {
+      margin-bottom: 15px;
+    }
+    p {
+      max-width: 220px;
+    }
+  }
+}
+// 930px
+@mixin mission-md-lg {
+  .mission {
+    &Item {
+      padding: 30px 20px;
+    }
+  }
+}
+// 750px
+@mixin mission-sm-md {
+  .mission {
+    padding: 40px 0;
+    &Item {
+      width: calc(50% - 20px);
+    }
+  }
+}
+// 540px
+@mixin mission-xsm-sm {
+  .mission {
+    &__inner {
+      &-row {
+        flex-direction: column;
+        margin: 0;
+      }
+    }
+    &Item {
+      width: 100%;
+      margin: 0 0 20px 0;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}
